@@ -1,0 +1,12 @@
+.DS_Store
+*.backup*
+*.bak
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swiftpm/
+Pods/

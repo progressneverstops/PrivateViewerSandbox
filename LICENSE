@@ -1,0 +1,55 @@
+                    GNU AFFERO GENERAL PUBLIC LICENSE
+                       Version 3, 19 November 2007
+
+ Copyright (C) 2026 Progress Never Stops
+ <joshua@progressneverstops.com>
+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU Affero General Public License as published
+ by the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU Affero General Public License for more details.
+
+ You should have received a copy of the GNU Affero General Public License
+ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+ ============================================================================
+
+ ADDITIONAL TERMS — Dual Licensing
+
+ This software is available under TWO licenses:
+
+ 1. GNU Affero General Public License v3.0 (this file)
+    - Free for personal, research, and commercial use
+    - Modifications must be shared under AGPL if you distribute or
+      provide the software as a network service
+    - Full AGPL-3.0 text: https://www.gnu.org/licenses/agpl-3.0.html
+
+ 2. Commercial License (see COMMERCIAL_LICENSE.md)
+    - For organizations that cannot comply with AGPL requirements
+    - Permits proprietary modifications and closed-source deployment
+    - Contact: joshua@progressneverstops.com
+
+ If you use this software under the AGPL, you must:
+   - Include this license in all copies
+   - Disclose source code of modifications
+   - Make source available to users who interact with the software
+     over a network (Section 13 of AGPL)
+   - Preserve all copyright notices
+
+ If AGPL does not work for your use case, a commercial license removes
+ these obligations. See COMMERCIAL_LICENSE.md or contact us.
+
+ ============================================================================
+
+ SPDX-License-Identifier: AGPL-3.0-or-later
+
+ The complete text of the GNU Affero General Public License v3.0 is
+ available at: https://www.gnu.org/licenses/agpl-3.0.html
+
+ This license applies to all files in this repository unless otherwise
+ noted in individual file headers.
